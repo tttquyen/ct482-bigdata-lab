@@ -1,0 +1,4 @@
+# Giữ xuống dòng kiểu Linux kể cả khi clone trên Windows (script chạy trong container)
+* text=auto eol=lf
+*.jar binary
+*.zip binary
